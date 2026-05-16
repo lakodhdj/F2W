@@ -21,7 +21,7 @@ cloud "VPS" as VPS #E8F4FC {
 
 U --> B : работа с сайтом
 B --> NPM : **HTTPS :443**\n(имя домена)
-NPM --> FE : **HTTP** проксирование\nна опубликованный порт\nfrontend (напр. :8080)
+NPM --> FE : **HTTP** проксирование\nна опубликованный порт\nfrontend (напр. :7080)
 FE --> BE : запросы **/api/**\nвнутренняя сеть Docker
 BE --> DB : SQL-запросы
 
@@ -33,7 +33,7 @@ end note
 
 note bottom of FE
   Сборка React (Vite) отдаётся как статика;
-  маршрут /api проксируется на backend:5050
+  маршрут /api проксируется на backend:4050
   (как в docker/nginx конфигурации проекта).
 end note
 

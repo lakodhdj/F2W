@@ -12,9 +12,9 @@ RUN npm ci --omit=dev && npm rebuild sqlite3 --build-from-source
 COPY server.js ./
 
 ENV NODE_ENV=production
-ENV PORT=5050
+ENV PORT=4050
 ENV HOST=0.0.0.0
 
-EXPOSE 5050
+EXPOSE 4050
 
 CMD ["node", "server.js"]
